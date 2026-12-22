@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Adaptive Tool Agent</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <div class="brand">
+                <div class="brand-icon">✦</div>
+                <h2>Adaptive AI</h2>
+            </div>
+
+            <button id="newChatBtn" class="new-chat">
+                + New Conversation
+            </button>
+
+            <div class="sidebar-section">
+                <p class="section-title">AVAILABLE TOOLS</p>
+
+                <div id="toolsList">
+                    Loading tools...
+                </div>
+            </div>
+
+            <div class="sidebar-bottom">
+                <div id="connectionStatus">
+                    ● Checking connection...
+                </div>
+            </div>
+
+        </aside>
+
+
+        <!-- Main Chat -->
+        <main class="main-content">
+
+            <header class="topbar">
+                <div>
+                    <h3>AI Assistant</h3>
+                    <p>Your intelligent tool execution assistant</p>
+                </div>
+
+                <button id="clearChatBtn" class="clear-btn">
+                    Clear Chat
+                </button>
+            </header>
+
+
+            <!-- Chat Messages -->
+            <section id="chatMessages" class="chat-messages">
+
+                <div class="welcome-screen" id="welcomeScreen">
+
+                    <div class="welcome-icon">✦</div>
+
+                    <h1>Welcome to Adaptive Tool Agent</h1>
+
+                    <p>
+                        Ask me anything. I'll intelligently select
+                        the right tool to complete your task.
+                    </p>
+
+                    <div class="suggestions">
+
+                        <button class="suggestion"
+                            data-message="Calculate 25 + 75">
+                            🧮 Calculate 25 + 75
+                        </button>
+
+                        <button class="suggestion"
+                            data-message="Analyze this text: Artificial intelligence is transforming technology.">
+                            📝 Analyze text
+                        </button>
+
+                        <button class="suggestion"
+                            data-message="Validate example@gmail.com">
+                            ✉ Validate an email
+                        </button>
+
+                        <button class="suggestion"
+                            data-message="Hello">
+                            👋 Say hello
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Message Input -->
+            <footer class="input-area">
+
+                <div class="input-box">
+
+                    <textarea
+                        id="messageInput"
+                        placeholder="Message Adaptive AI..."
+                        rows="1">
+                    </textarea>
+
+                    <button id="sendBtn">
+                        ➤
+                    </button>
+
+                </div>
+
+                <p class="input-note">
+                    Adaptive Tool Agent • AI-powered intelligent execution
+                </p>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="/static/script.js"></script>
+
+</body>
+</html>

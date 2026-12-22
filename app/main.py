@@ -1,4 +1,8 @@
+from pathlib import Path
+
 from fastapi import FastAPI
+from fastapi.staticfiles import StaticFiles
+from fastapi.responses import FileResponse
 from pydantic import BaseModel
 
 from app.agent.agent import AdaptiveAgent
@@ -20,8 +24,22 @@ app = FastAPI(
 )
 
 
+# Frontend static files
+BASE_DIR = Path(__file__).resolve().parent.parent
+STATIC_DIR = BASE_DIR / "static"
+INDEX_FILE = STATIC_DIR / "index.html"
+
+# Mount static files
+app.mount(
+    "/static",
+    StaticFiles(directory=STATIC_DIR, check_dir=False),
+    name="static"
+)
+
+
 # Create Tool Registry
 registry = ToolRegistry()
+
 
 # Register tools
 registry.register_tool(
@@ -64,18 +82,24 @@ class ChatRequest(BaseModel):
     message: str
 
 
-# Root endpoint
+# Root endpoint - Frontend
 @app.get("/")
 def home():
+
+    if INDEX_FILE.exists():
+        return FileResponse(INDEX_FILE)
+
     return {
         "message": "Welcome to Adaptive Tool Agent!",
-        "status": "Running successfully"
+        "status": "Running successfully",
+        "frontend": "index.html not found"
     }
 
 
 # Health endpoint
 @app.get("/health")
 def health_check():
+
     return {
         "status": "healthy"
     }
