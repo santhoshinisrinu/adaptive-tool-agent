@@ -1,10 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Adaptive Tool Agent</title>
+    <title>Adaptive AI | Intelligent Tool Agent</title>
+
+    <meta name="description"
+        content="Adaptive AI is an intelligent agent that understands user requests and selects the right tools to complete tasks.">
 
     <link rel="stylesheet" href="/static/style.css">
 </head>
@@ -13,86 +17,168 @@
 
     <div class="app-container">
 
-        <!-- Sidebar -->
+        <!-- SIDEBAR -->
         <aside class="sidebar">
 
             <div class="brand">
                 <div class="brand-icon">✦</div>
-                <h2>Adaptive AI</h2>
+                <div class="brand-text">
+                    <h2>Adaptive AI</h2>
+                    <span>Intelligent Agent</span>
+                </div>
             </div>
 
-            <button id="newChatBtn" class="new-chat">
-                + New Conversation
-            </button>
+            <div class="sidebar-menu">
 
-            <div class="sidebar-section">
-                <p class="section-title">AVAILABLE TOOLS</p>
+                <p class="menu-heading">WORKSPACE</p>
 
-                <div id="toolsList">
-                    Loading tools...
-                </div>
+                <a href="#dashboardPage" class="menu-item">
+                    <span>▦</span> Dashboard
+                </a>
+
+                <a href="#assistantPage" class="menu-item">
+                    <span>✧</span> AI Assistant
+                </a>
+
+                <a href="#toolsPage" class="menu-item">
+                    <span>⚙</span> Available Tools
+                </a>
+
+                <a href="#workflowPage" class="menu-item">
+                    <span>⟳</span> How It Works
+                </a>
+
+                <p class="menu-heading">MANAGEMENT</p>
+
+                <a href="#historyPage" class="menu-item">
+                    <span>◷</span> Chat History
+                </a>
+
+                <a href="#settingsPage" class="menu-item">
+                    <span>⚙</span> Settings
+                </a>
+
             </div>
 
             <div class="sidebar-bottom">
-                <div id="connectionStatus">
-                    ● Checking connection...
+
+                <div class="connection-card">
+                    <span class="status-dot"></span>
+                    <div>
+                        <strong>System Status</strong>
+                        <small id="connectionStatus">Connecting...</small>
+                    </div>
                 </div>
+
+                <div class="sidebar-footer">
+                    <span>✦</span>
+                    <span>Powered by Adaptive AI</span>
+                </div>
+
             </div>
 
         </aside>
 
 
-        <!-- Main Chat -->
+        <!-- MAIN CONTENT -->
         <main class="main-content">
 
+            <!-- TOPBAR -->
             <header class="topbar">
+
                 <div>
-                    <h3>AI Assistant</h3>
-                    <p>Your intelligent tool execution assistant</p>
+                    <p class="topbar-subtitle">INTELLIGENT WORKSPACE</p>
+                    <h2>AI Assistant</h2>
                 </div>
 
-                <button id="clearChatBtn" class="clear-btn">
-                    Clear Chat
-                </button>
+                <div class="topbar-actions">
+
+                    <div class="status-badge">
+                        <span class="status-dot"></span>
+                        AI Agent
+                    </div>
+
+                    <button id="newChatBtn" class="secondary-btn">
+                        + New Chat
+                    </button>
+
+                    <button id="clearChatBtn" class="secondary-btn">
+                        Clear Chat
+                    </button>
+
+                </div>
+
             </header>
 
 
-            <!-- Chat Messages -->
-            <section id="chatMessages" class="chat-messages">
+            <!-- DASHBOARD -->
+            <section id="dashboardPage" class="page">
 
-                <div class="welcome-screen" id="welcomeScreen">
+                <div class="hero-section">
 
-                    <div class="welcome-icon">✦</div>
+                    <div class="hero-content">
 
-                    <h1>Welcome to Adaptive Tool Agent</h1>
+                        <span class="hero-label">WELCOME TO ADAPTIVE AI</span>
 
-                    <p>
-                        Ask me anything. I'll intelligently select
-                        the right tool to complete your task.
-                    </p>
+                        <h1>Your Intelligent AI Workspace</h1>
 
-                    <div class="suggestions">
+                        <p>
+                            A smart AI agent that understands your requests,
+                            selects appropriate tools, and delivers results.
+                        </p>
 
-                        <button class="suggestion"
-                            data-message="Calculate 25 + 75">
-                            🧮 Calculate 25 + 75
-                        </button>
+                        <a href="#assistantPage" class="primary-btn">
+                            Start Conversation →
+                        </a>
 
-                        <button class="suggestion"
-                            data-message="Analyze this text: Artificial intelligence is transforming technology.">
-                            📝 Analyze text
-                        </button>
+                    </div>
 
-                        <button class="suggestion"
-                            data-message="Validate example@gmail.com">
-                            ✉ Validate an email
-                        </button>
+                    <div class="hero-symbol">✦</div>
 
-                        <button class="suggestion"
-                            data-message="Hello">
-                            👋 Say hello
-                        </button>
+                </div>
 
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <span class="stat-icon">⚙</span>
+                        <h3>Intelligent</h3>
+                        <p>Tool Selection</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <span class="stat-icon">✧</span>
+                        <h3>AI Powered</h3>
+                        <p>Decision Making</p>
+                    </div>
+
+                    <div class="stat-card">
+                        <span class="stat-icon">◷</span>
+                        <h3>Context Aware</h3>
+                        <p>Conversation Memory</p>
+                    </div>
+
+                </div>
+
+                <div class="section-heading">
+                    <h2>What can Adaptive AI do?</h2>
+                    <p>Explore the capabilities of your intelligent agent.</p>
+                </div>
+
+                <div class="feature-grid">
+
+                    <div class="feature-card">
+                        <h3>Intelligent Tool Selection</h3>
+                        <p>Automatically identifies the appropriate tool for a request.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <h3>Conversation Memory</h3>
+                        <p>Uses previous conversation context to understand follow-up requests.</p>
+                    </div>
+
+                    <div class="feature-card">
+                        <h3>Smart Processing</h3>
+                        <p>Processes calculations, text, and other supported tasks.</p>
                     </div>
 
                 </div>
@@ -100,33 +186,186 @@
             </section>
 
 
-            <!-- Message Input -->
-            <footer class="input-area">
+            <!-- AI ASSISTANT -->
+            <section id="assistantPage" class="page assistant-page">
 
-                <div class="input-box">
+                <div class="assistant-header">
+                    <div>
+                        <h2>How can I help you today?</h2>
+                        <p>Ask something. I'll choose the right tool for you.</p>
+                    </div>
+                </div>
 
-                    <textarea
-                        id="messageInput"
-                        placeholder="Message Adaptive AI..."
-                        rows="1">
-                    </textarea>
+                <div id="chatMessages" class="chat-messages">
 
-                    <button id="sendBtn">
-                        ➤
-                    </button>
+                    <div id="welcomeScreen" class="welcome-screen">
+
+                        <div class="welcome-icon">✦</div>
+
+                        <h1>Meet Your Adaptive AI Agent</h1>
+
+                        <p>
+                            I can understand your requests, select tools,
+                            and help you complete tasks intelligently.
+                        </p>
+
+                        <div class="suggestions">
+
+                            <button class="suggestion"
+                                data-message="Calculate 250 + 350">
+                                Calculate 250 + 350
+                            </button>
+
+                            <button class="suggestion"
+                                data-message="Analyze this text: Artificial Intelligence is transforming technology.">
+                                Analyze Text
+                            </button>
+
+                            <button class="suggestion"
+                                data-message="Write a greeting message">
+                                Generate Greeting
+                            </button>
+
+                            <button class="suggestion"
+                                data-message="Validate the email test@example.com">
+                                Validate Email
+                            </button>
+
+                        </div>
+
+                    </div>
 
                 </div>
 
-                <p class="input-note">
-                    Adaptive Tool Agent • AI-powered intelligent execution
-                </p>
+                <div class="chat-input-container">
 
-            </footer>
+                    <div class="input-wrapper">
+
+                        <textarea
+                            id="messageInput"
+                            placeholder="Message Adaptive AI..."
+                            rows="1"
+                        ></textarea>
+
+                        <button id="sendBtn" class="send-btn">
+                            ↑
+                        </button>
+
+                    </div>
+
+                    <p class="input-disclaimer">
+                        Adaptive AI can make mistakes. Verify important results.
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- AVAILABLE TOOLS -->
+            <section id="toolsPage" class="page">
+
+                <div class="section-heading">
+                    <h1>Available Tools</h1>
+                    <p>Tools that your intelligent agent can execute.</p>
+                </div>
+
+                <div id="toolsList" class="tool-grid">
+                    <p>Loading available tools...</p>
+                </div>
+
+            </section>
+
+
+            <!-- HOW IT WORKS -->
+            <section id="workflowPage" class="page">
+
+                <div class="section-heading">
+                    <h1>How Adaptive AI Works</h1>
+                    <p>Understand the intelligent tool-selection workflow.</p>
+                </div>
+
+                <div class="workflow-container">
+
+                    <div class="workflow-card">
+                        <span>01</span>
+                        <h3>User Input</h3>
+                        <p>The user submits a request through the chat interface.</p>
+                    </div>
+
+                    <div class="workflow-card">
+                        <span>02</span>
+                        <h3>Intent Understanding</h3>
+                        <p>The agent analyzes the request and identifies the required task.</p>
+                    </div>
+
+                    <div class="workflow-card">
+                        <span>03</span>
+                        <h3>Tool Selection</h3>
+                        <p>The appropriate tool is selected automatically.</p>
+                    </div>
+
+                    <div class="workflow-card">
+                        <span>04</span>
+                        <h3>Tool Execution</h3>
+                        <p>The selected tool processes the request.</p>
+                    </div>
+
+                    <div class="workflow-card">
+                        <span>05</span>
+                        <h3>Result Generation</h3>
+                        <p>The result is returned to the user through the assistant.</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- CHAT HISTORY -->
+            <section id="historyPage" class="page">
+
+                <div class="section-heading">
+                    <h1>Chat History</h1>
+                    <p>Review your previous conversations.</p>
+                </div>
+
+                <div id="historyList" class="history-list">
+                    <p>Loading conversation history...</p>
+                </div>
+
+            </section>
+
+
+            <!-- SETTINGS -->
+            <section id="settingsPage" class="page">
+
+                <div class="section-heading">
+                    <h1>Settings</h1>
+                    <p>Application information and system status.</p>
+                </div>
+
+                <div class="settings-card">
+                    <h3>Application Information</h3>
+                    <p><strong>Application:</strong> Adaptive AI</p>
+                    <p><strong>Type:</strong> Intelligent Tool Agent</p>
+                    <p><strong>Backend:</strong> FastAPI</p>
+                    <p><strong>AI Integration:</strong> Groq with fallback selection</p>
+                </div>
+
+                <div class="settings-card">
+                    <h3>System Connection</h3>
+                    <p id="settingsConnectionStatus">Checking system status...</p>
+                </div>
+
+            </section>
 
         </main>
 
     </div>
 
+
+    <!-- JAVASCRIPT -->
     <script src="/static/script.js"></script>
 
 </body>
